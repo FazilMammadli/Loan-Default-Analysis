@@ -75,11 +75,5 @@ Based on the analysis, we recommend the following actions:
 ### Limitations
 -  We had to replace null values in the Annual income column with the average values of entries with values.
 -  We also remove all duplicate entries in order to get an unbiased result.
-    
-### Collaborators
--  [@efoosag](https://www.linkedin.com/in/efoosag)
--  [@Mercysmart](https://www.linkedin.com/in/mercy-mercysmart-338628218/)
-   
-### References
--  [Stack Overflow](https://stack.com)
+
 
